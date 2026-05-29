@@ -1,0 +1,102 @@
+[
+  {
+    "instruction": "Identify the correct spelling of the following word.",
+    "input": "Ocassion",
+    "output": "The correct spelling is 'Occasion.'"
+  },
+  {
+    "instruction": "What is an antonym of 'complicated'?",
+    "input": "",
+    "output": "An antonym of 'complicated' is 'simple'."
+  },
+  {
+    "instruction": "Convert the active sentence to passive: 'The chef cooks the meal every day.'",
+    "input": "",
+    "output": "The meal is cooked by the chef every day."
+  },
+  {
+    "instruction": "Rewrite the sentence using a simile.",
+    "input": "The car is very fast.",
+    "output": "The car is as fast as lightning."
+  },
+  {
+    "instruction": "What type of cloud is typically associated with thunderstorms?",
+    "input": "",
+    "output": "The type of cloud typically associated with thunderstorms is cumulonimbus."
+  },
+  {
+    "instruction": "Name the author of 'Pride and Prejudice'.",
+    "input": "",
+    "output": "Jane Austen."
+  },
+  {
+    "instruction": "Simplify the following expression: 2x + 3x",
+    "input": "",
+    "output": "5x"
+  },
+  {
+    "instruction": "What is the capital of France?",
+    "input": "",
+    "output": "The capital of France is Paris."
+  },
+  {
+    "instruction": "Translate to Spanish: 'Hello, how are you?'",
+    "input": "",
+    "output": "Hola, ¿cómo estás?"
+  },
+  {
+    "instruction": "Calculate the area of a circle with radius 5.",
+    "input": "",
+    "output": "The area is approximately 78.54 square units."
+  },
+  {
+    "instruction": "What is the chemical symbol for gold?",
+    "input": "",
+    "output": "Au"
+  },
+  {
+    "instruction": "Explain the difference between a noun and a verb.",
+    "input": "",
+    "output": "A noun is a word that represents a person, place, thing, or idea. A verb is a word that expresses an action or state of being."
+  },
+  {
+    "instruction": "Convert 100 degrees Celsius to Fahrenheit.",
+    "input": "",
+    "output": "212 degrees Fahrenheit"
+  },
+  {
+    "instruction": "What is the largest planet in our solar system?",
+    "input": "",
+    "output": "Jupiter is the largest planet in our solar system."
+  },
+  {
+    "instruction": "Provide a synonym for 'happy'.",
+    "input": "",
+    "output": "Joyful"
+  },
+  {
+    "instruction": "Identify the subject in the sentence: 'The cat sat on the mat.'",
+    "input": "",
+    "output": "The subject is 'The cat'."
+  },
+  {
+    "instruction": "What is the square root of 144?",
+    "input": "",
+    "output": "12"
+  },
+  {
+    "instruction": "Name three primary colors.",
+    "input": "",
+    "output": "Red, blue, and yellow are primary colors."
+  },
+  {
+    "instruction": "Explain what photosynthesis is.",
+    "input": "",
+    "output": "Photosynthesis is the process by which plants use sunlight, water, and carbon dioxide to produce oxygen and energy in the form of sugar."
+  },
+  {
+    "instruction": "What is the formula for water?",
+    "input": "",
+    "output": "H2O"
+  }
+]
